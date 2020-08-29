@@ -13,8 +13,9 @@ F1         | PL 112000	      | 1      | Sicherungshalter
 F1         | ESKA 520.023     | 1      | Sicherung 4 A flink
 U1         | LM 1117 T3,3     | 1      | LDO 3,3 V
 J1, J2     | RND 205-00631    | 1      | Stiftleiste
-J3, J6, J7 | WAGO 250-503     | 3      | Klemmleiste
-J4, J5     | WAGO 250-508     | 2      | Klemmleiste
+J3, J6     | WAGO 250-503     | 2      | Klemmleiste für LED-Streifen (optional, könnte auch angelötet werden)
+J4, J5     | WAGO 250-508     | 2      | Klemmleiste für LED-Streifen (optional, könnte auch angelötet werden)
+J7         | WAGO 250-503     | 1      | Klemmleiste für Netzteil
 SW1 - SW3  | TASTER 3301      | 3      | Taster 6mm
 
 #### Sonstige Teile
