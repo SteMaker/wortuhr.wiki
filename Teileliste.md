@@ -38,12 +38,22 @@ TSL2561      | optional: Helligkeitssensor | 1        | z.B. [eBay](https://www.
 
 ***
 
+
+## Netzteil
+
+Steckernetzteil mit 5 Volt und mindestens 3 Ampere, die LEDs sind sehr hungrig :)
+
+
+***
+
+
 ## Front
 
 gedruckt oder gelasert
 
 
 ***
+
 
 ## Gehäuse
 
