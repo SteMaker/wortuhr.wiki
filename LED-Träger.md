@@ -9,4 +9,4 @@ Diese werden dann in wechselnder Orientierung aufgeklebt (`Din` und `DO` und die
 Anschließend werden die LED-Streifen in Schlangenlinien mit Litze verbunden.
 Der `Din` oben rechts wird an der Steuerplatine an **LED DATA** angeschlossen.
 
-Jeder Streifen muss mit `+5V` und `GND` verbunden werden. Zur besseren Kabelführung empfiehlt es sich, `GND` von links und `+5V` von rechts anzuschließen.
+Jeder Streifen muss mit `+5V` und `GND` verbunden werden. Zur besseren Kabelführung an der Platine empfiehlt es sich, `GND` von links und `+5V` von rechts anzuschließen.
