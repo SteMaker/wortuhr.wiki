@@ -1,4 +1,4 @@
-### Diese bezieht sich auf die Platine V2 (längliche Form)
+**Diese Beschreibung bezieht sich auf die Platine V2 (längliche Form)**
 
 Zuerst wird der ESP-12F angelötet, danach die anderen Bauteile (Taster, Kondensatoren, Spannungsregler).
 
