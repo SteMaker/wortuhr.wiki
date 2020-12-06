@@ -1,9 +1,19 @@
-# Bauanleitung
+Die Wortuhr kann grundsätzlich in zwei Varianten gebaut werden:
+* *Variante A:* gedruckte Front aus dem 3D-Drucker
+* *Variante B:* gelaserte Front aus Papier oder Acrylglas
+
+
+
+## Bauanleitung
 
 * [Teileliste](https://github.com/SteMaker/wortuhr/wiki/Teileliste)
 * [Bestückung der Platine](https://github.com/SteMaker/wortuhr/wiki/Platine)
 * [Flashen der Firmware](https://github.com/SteMaker/wortuhr/wiki/Flashen-der-Firmware)
 * [LED-Träger](https://github.com/SteMaker/wortuhr/wiki/LED-Tr%C3%A4ger)
 * [Helligkeitssensor (optional)](https://github.com/SteMaker/wortuhr/wiki/Helligkeitssensor)
-* [Zusammenbau im Rahmen](https://github.com/SteMaker/wortuhr/wiki/Zusammenbau)
+* [Zusammenbau im Rahmen (Variante B)](https://github.com/SteMaker/wortuhr/wiki/Zusammenbau_Variante_B)
+
+## Betrieb
+
 * [Inbetriebnahme](https://github.com/SteMaker/wortuhr/wiki/Inbetriebnahme)
+* [Konfiguration](https://github.com/SteMaker/wortuhr/wiki/Konfiguration)
