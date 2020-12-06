@@ -6,7 +6,7 @@
 * [LED-Träger](https://github.com/SteMaker/wortuhr/wiki/LED-Tr%C3%A4ger)
 * [Helligkeitssensor (optional)](https://github.com/SteMaker/wortuhr/wiki/Helligkeitssensor)
 * [Zusammenbau (Variante A)](https://github.com/SteMaker/wortuhr/wiki/Zusammenbau-Variante-A)
-* [Zusammenbau im Rahmen (Variante B)](https://github.com/SteMaker/wortuhr/wiki/Zusammenbau-Variante-B)
+* [Zusammenbau (Variante B)](https://github.com/SteMaker/wortuhr/wiki/Zusammenbau-Variante-B)
 
 ## Betrieb
 
