@@ -7,4 +7,4 @@ Nach dem Speichern dieser Einstellungen startet die Wortuhr neu und sollte sich 
 Der Accesspoint wird nach 15 Minuten automatisch abgeschaltet, egal ob sich jemand verbunden hat oder nicht. Um ihn wieder zu aktivieren, muss die Uhr neu gestartet werden.
 
 
-Um die Konfiguration zu ändern, wird kurz der Taster `CONFIG` gedrückt. Dabei werden sofort alle Eisntellugnen gelöscht, die Wortuhr startet neu und erstellt wieder den WLAN Accesspoint `WORTUHR_AP`.
+Um die Konfiguration zu ändern, wird kurz der Taster `CONFIG` gedrückt. Dabei werden sofort alle Einstellugnen gelöscht, die Wortuhr startet neu und erstellt wieder den WLAN Accesspoint `WORTUHR_AP`.
