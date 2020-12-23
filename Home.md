@@ -18,3 +18,6 @@ Die Wortuhr kann grundsätzlich in zwei Varianten gebaut werden:
 
 * [Inbetriebnahme](https://github.com/SteMaker/wortuhr/wiki/Inbetriebnahme)
 * [Konfiguration](https://github.com/SteMaker/wortuhr/wiki/Konfiguration)
+
+
+![Wortuhr komplett zusammengebaut](https://github.com/SteMaker/wortuhr/blob/master/pics/wortuhr_komplett_schwarz_wei%C3%9F.jpg)
